@@ -1,15 +1,14 @@
 export const ADMIN_EMAILS = [
   "anilbajpai1987@gmail.com",
   "divyashukla515@gmail.com",
+  "abtalks.podcast@gmail.com",
+  "shukla.abhilash.xp@gmail.com"
 ];
 
 export const EMPLOYEES = [
   { name: "Sohail", email: "sksohailswaraj@gmail.com", baseSalary: 30000 },
   { name: "Suyash", email: "contactsuyashgupta@gmail.com", baseSalary: 30000 },
   { name: "Sarthak", email: "sarthakgupta.ksj@gmail.com", baseSalary: 30000 },
-  { name: "Shivansh", email: "shivanshrai2316@gmail.com", baseSalary: 15000 },
-  { name: "Zainab", email: "Zainabshujatali@gmail.com", baseSalary: 10000 },
-  { name: "Shashank", email: "Shashankmishra00026@gmail.com", baseSalary: 20000 },
   { name: "Rudra", email: "Mrudra850@gmail.com", baseSalary: 18000 },
   { name: "Swarit", email: "swa172acc@gmail.com", baseSalary: 25000 },
   { name: "BB", email: "contact.bigbetsai@gmail.com", baseSalary: 0 },
